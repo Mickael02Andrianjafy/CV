@@ -1,0 +1,554 @@
+
+/* PAGE PRINCIPALE */
+body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2.5rem;
+
+    --couleur-fond: #ffffff;
+    --couleur-texte: #111111;
+    --couleur-lien: #111111;
+    --couleur-bordure: #222222;
+
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* BARRE DE PROGRESSION */
+.barre-progression {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: #dddddd;
+    z-index: 9999;
+}
+
+#progression {
+    width: 100%;
+    height: 100%;
+    background-color: #3b82f6;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: progressionPage linear;
+    animation-timeline: scroll(root block);
+}
+
+@keyframes progressionPage {
+    to {
+        transform: scaleX(1);
+    }
+}
+
+/* EN-TETE */
+.en_tete {
+    position: fixed;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    padding: 10px 25px;
+    background-color: #172554;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+
+    box-sizing: border-box;
+    z-index: 999;
+
+    border-bottom: 2px solid #3b82f6;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* BOUTONS */
+.btn, .btnPDF {
+    padding: 9px 17px;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    cursor: pointer;
+
+    background-color: #334155;
+    color: #ffffff;
+
+    font-size: 14px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* SURVOL DES BOUTONS */
+.btn:hover, .btnPDF:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* BOUTON RETOUR EN HAUT */
+#retourHaut {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #172554;
+    color: white;
+
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 1000;
+
+    transition: 0.3s;
+}
+
+/* Effet au survol */
+#retourHaut:hover {
+    background-color: #2563eb;
+    transform: translateY(-5px);
+}
+
+/* PHOTO DES OUTILS */
+.photo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* PHOTO DE PROFIL */
+.img {
+    width: 230px;
+    height: 200px;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    padding-top: 45px;
+}
+
+h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    align-self: end;
+}
+
+/* LIENS */
+a {
+    text-decoration: none;
+    color: var(--couleur-lien);
+}
+
+a:hover {
+    color: #2563eb;
+    transform: translateX(5px);
+}
+
+/* ANIMATION DES ICONES DE CONTACT */
+.liens-contact a i {
+    transition: transform 0.3s ease;
+}
+
+.liens-contact a:hover i {
+    transform: scale(1.25);
+}
+
+/* EN-TETE DU CV */
+.tete {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.liens-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* SECTIONS */
+section {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    border-top: 2px solid var(--couleur-bordure);
+    gap: 50px;
+    color: var(--couleur-texte);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* LISTES */
+li {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: inherit;
+}
+
+.OUTILS li {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.OUTILS li:hover {
+    transform: translateX(8px);
+}
+
+.OUTILS li img {
+    transition: transform 0.3s ease;
+}
+
+.OUTILS li:hover img {
+    transform: scale(1.15);
+}
+
+/* OUTILS ET LOGICIELS */
+.F {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.OUTILS {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* AGRANDISSEMENT PHOTO */
+.img:hover {
+    transform: scale(1.05);
+}
+
+/* FENETRE DE LA PHOTO */
+#fenetrePhoto {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#fenetrePhoto:target {
+    display: flex;
+}
+
+/* PHOTO AGRANDIE */
+#photoAgrandie {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* BOUTON FERMER PHOTO */
+#fenetrePhoto .fermerPhoto {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 45px;
+    text-decoration: none;
+}
+
+/* MODE SOMBRE SANS JAVASCRIPT */
+#theme {
+    display: none;
+}
+
+body:has(#theme:checked) {
+    --couleur-fond: #121212;
+    --couleur-texte: #f1f1f1;
+    --couleur-lien: #f1f1f1;
+    --couleur-bordure: #777777;
+}
+
+body:has(#theme:checked) .en_tete {
+    background-color: #090f20;
+    border-bottom-color: #60a5fa;
+}
+
+body:has(#theme:checked) .en_tete label {
+    background-color: #e2e8f0;
+    color: #172554;
+    border-color: #cbd5e1;
+}
+
+.icone-soleil,
+.texte-clair {
+    display: none;
+}
+
+body:has(#theme:checked) .icone-lune,
+body:has(#theme:checked) .texte-sombre {
+    display: none;
+}
+
+body:has(#theme:checked) .icone-soleil,
+body:has(#theme:checked) .texte-clair {
+    display: inline;
+}
+
+/* TITRES ET TEXTES */
+h1, h2, h3, h4, p, li {
+    color: inherit;
+}
+
+/* MASQUER LES ELEMENTS INUTILES DANS LE PDF */
+@media print {
+    .barre-progression,
+    .en_tete,
+    #retourHaut,
+    #fenetrePhoto {
+        display: none !important;
+    }
+
+    body {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        background: white !important;
+        color: black !important;
+    }
+
+    section {
+        break-inside: avoid;
+        box-shadow: none !important;
+        transform: none !important;
+    }
+
+    a {
+        color: black !important;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+/* ==========================================
+   RESPONSIVE TELEPHONE UNIQUEMENT
+   ========================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* PAGE */
+    body {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        padding-top: 80px;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    /* BARRE DU HAUT */
+    .en_tete {
+        padding: 8px 12px;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* BOUTONS */
+    .btn, .btnPDF {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    /* EN-TETE DU CV */
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .img {
+        width: 140px;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    .tete {
+        width: 100%;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        text-align: center;
+        align-self: center;
+    }
+
+    /* CONTACT */
+    .liens-contact {
+        width: 100%;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .liens-contact a {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+        max-width: 100%;
+    }
+
+    /* SECTIONS */
+    section {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 0;
+    }
+
+    section h2 {
+        font-size: 1.15rem;
+        margin-bottom: 5px;
+    }
+
+    section p,
+    section li {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* OUTILS ET LOGICIELS */
+    .F {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .OUTILS {
+        grid-column: 1;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .OUTILS > div {
+        width: 100%;
+    }
+
+    .OUTILS ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        padding-left: 0;
+    }
+
+    .OUTILS li {
+        font-size: 13px;
+        gap: 6px;
+        overflow-wrap: anywhere;
+    }
+
+    .photo {
+        width: 35px;
+        height: 35px;
+        flex-shrink: 0;
+    }
+
+    /* BOUTON RETOUR EN HAUT */
+    #retourHaut {
+        right: 15px;
+        bottom: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+    /* PHOTO AGRANDIE */
+    #photoAgrandie {
+        max-width: 95%;
+        max-height: 80%;
+    }
+
+    #fenetrePhoto .fermerPhoto {
+        top: 15px;
+        right: 20px;
+    }
+
+    /* PIED DE PAGE */
+    footer {
+        font-size: 12px;
+        padding: 10px 0;
+    }
+}
+
+/* PETITS TELEPHONES */
+@media screen and (max-width: 350px) {
+
+    body {
+        padding: 10px;
+        padding-top: 75px;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    .btn, .btnPDF {
+        font-size: 11px;
+        padding: 7px 9px;
+    }
+
+    .OUTILS ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* DEFILEMENT FLUIDE */
+html {
+    scroll-behavior: smooth;
+}
+
+/* LIEN DU BOUTON PDF */
+.btnPDF {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+/* LIEN DE LA PHOTO */
+.lien-photo {
+    display: inline-block;
+}

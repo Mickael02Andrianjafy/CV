@@ -1,0 +1,374 @@
+
+/* REGLAGES GENERAUX */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: #F5F1E8;
+    font-family: "Times New Roman", Times, serif;
+    color: #FFFFFF;
+
+    overflow-x: hidden;
+}
+
+/* CARTE PRINCIPALE */
+main {
+    width: 100%;
+    max-width: 950px;
+
+    background: #29443A;
+    border: 1px solid #52685C;
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+
+    animation: apparition 0.8s ease;
+}
+
+/* ANIMATION */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PRESENTATION */
+.accueil {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    padding: 35px;
+
+    background: #29443A;
+}
+
+/* IMAGE */
+.img {
+    width: 260px;
+    height: 320px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 10px;
+    border: 3px solid #D6C2A1;
+
+    flex-shrink: 0;
+}
+
+/* TEXTE */
+.tete {
+    background: transparent;
+    flex: 1;
+}
+
+h1 {
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #D6C2A1;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #E8E8E2;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.decouverte {
+    color: #D6C2A1;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* RESEAUX SOCIAUX */
+.reseaux {
+    display: flex;
+    gap: 15px;
+}
+
+.reseaux a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #FFFFFF;
+    background: #3C594B;
+
+    border-radius: 50%;
+    border: 1px solid #718276;
+
+    font-size: 19px;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.reseaux a:hover {
+    background: #B96F50;
+    border-color: #B96F50;
+    transform: translateY(-4px);
+}
+
+/* SECTION DU BOUTON */
+.A {
+    display: flex;
+    justify-content: center;
+
+    padding: 22px;
+
+    background: #20352E;
+    border-top: 1px solid #52685C;
+}
+
+/* BOUTON CV */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 25px;
+
+    background: #B96F50;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #D08B6B;
+    transform: translateY(-3px);
+}
+
+/* PIED DE PAGE */
+footer {
+    padding: 13px;
+    text-align: center;
+
+    background: #20352E;
+}
+
+footer p {
+    color: #D2D8D0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE TELEPHONES UNIQUEMENT */
+@media screen and (max-width: 600px) {
+
+    body {
+        min-height: 100vh;
+        min-height: 100svh;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        padding: 12px;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 12px;
+    }
+
+    /* PRESENTATION */
+    .accueil {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        gap: 18px;
+        padding: 22px 16px;
+    }
+
+    /* IMAGE */
+    .img {
+        width: 150px;
+        height: 165px;
+    }
+
+    /* TEXTE */
+    .tete {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .decouverte {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    /* RESEAUX SOCIAUX */
+    .reseaux {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .reseaux a {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    /* BOUTON */
+    .A {
+        padding: 16px;
+    }
+
+    .btn {
+        font-size: 15px;
+        padding: 12px 20px;
+    }
+
+    /* PIED DE PAGE */
+    footer {
+        padding: 12px 8px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
+
+/* TRES PETITS TELEPHONES */
+@media screen and (max-width: 350px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .accueil {
+        padding: 18px 12px;
+        gap: 14px;
+    }
+
+    .img {
+        width: 130px;
+        height: 145px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .description,
+    .decouverte {
+        font-size: 13px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 11px 15px;
+    }
+}
+
+/* ECRANS DE FAIBLE HAUTEUR SUR ORDINATEUR */
+@media screen and (max-height: 650px) and (min-width: 601px) {
+
+    body {
+        align-items: flex-start;
+    }
+
+    .accueil {
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .img {
+        width: 200px;
+        height: 230px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.45;
+        margin-bottom: 8px;
+    }
+
+    .decouverte {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .A {
+        padding: 12px;
+    }
+
+    footer {
+        padding: 9px;
+    }
+}

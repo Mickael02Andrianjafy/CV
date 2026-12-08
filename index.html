@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+    <script src="main.js" defer></script>
+
+    <title>CV - Mickaël ANDRIANJAFY</title>
+</head>
+<body>
+
+    <div class="barre-progression">
+        <div id="progression"></div>
+    </div>
+
+    <div class="en_tete">
+        <button id="boutonTheme" class="btn">
+            <i class="fa-solid fa-moon"></i>
+            Mode sombre
+        </button>
+        <button id="boutonPDF" class="btnPDF">
+            <i class="fa-solid fa-download"></i>
+            Télécharger
+        </button>
+    </div>
+    <button id="retourHaut" title="Retour en haut">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <header>
+        <img src="IMG-20261129-WA0005.jpg"
+             alt="Photo de Mickaël ANDRIANJAFY"
+             class="img"
+             id="photoProfil"
+             onclick="agrandirPhoto()">
+        <div class="tete">
+            <h1>Mickaël Mamitiana ANDRIANJAFY</h1>
+            <h2>Administration systèmes et réseaux</h2>
+            <nav class="liens-contact">
+
+                <a href="https://mail.google.com/mail/?view=cm&to=mickaelandrianjafyy@gmail.com" target="_blank">
+                    <i class="fa-solid fa-envelope"></i>
+                    Email : mickaelandrianjafyy@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/mickaël-mamitiana-andrianjafy-92319b454" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn : Mickaël Mamitiana ANDRIANJAFY
+                </a>
+                <a href="https://wa.me/261385446972" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp : 0385446972
+                </a>
+                <a href="https://github.com/Mickael02Andrianjafy" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub : Mickael02Andrianjafy
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Antananarivo+Madagascar"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Localisation : Antananarivo, Madagascar
+                </a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- OBJECTIF -->
+        <section>
+            <h2>OBJECTIF</h2>
+            <p>
+                Étudiant passionné par les nouvelles technologies.<br>
+                Je souhaite développer mes compétences dans le domaine de l'administration des systèmes et des réseaux.<br>
+                Motivé et sérieux, je souhaite mettre en pratique mes connaissances, acquérir de nouvelles expériences et contribuer à la gestion et à la maintenance des infrastructures informatiques.
+            </p>
+        </section>
+        <!-- FORMATION -->
+        <section>
+            <h2>FORMATION</h2>
+           <div>
+                <p>
+                    ISPM - Institut Supérieur Polytechnique de Madagascar
+                    <br>- Électronique, Systèmes Informatiques et Intelligence Artificielle
+                </p>
+                <p>
+                    Lycée Technique et Professionnel Ampasampito
+                    <br>- Technologie Générale Industrielle
+                </p>
+            </div>
+        </section>
+        <!-- EXPÉRIENCE ET FORMATION PROFESSIONNELLE -->
+        <section>
+            <h2>EXPÉRIENCE ET FORMATION PROFESSIONNELLE</h2>
+           <article>
+
+                <div class="Photoshop">
+
+                    <h3>Orange Digital Center - 2026</h3>
+                    <h4>Créer des visuels percutants pour les réseaux sociaux</h4>
+
+                    <ul>
+                        <li>- Design graphique avec Photoshop</li>
+                    </ul>
+
+                </div>
+
+                <div class="Cybersecurite">
+
+                    <h3>Orange Digital Center - 2026</h3>
+                    <h4>Cybersécurité</h4>
+
+                    <ul>
+                        <li>- Sécurisation des données et gestion des risques</li>
+                        <li>- Identification des menaces et évaluation des principaux risques liés à la sécurité numérique</li>
+                    </ul>
+
+                </div>
+
+                <div class="robots">
+
+                    <h3>Orange Digital Center - 2026</h3>
+                    <h4>Comprendre le fonctionnement des robots</h4>
+
+                    <ul>
+                        <li>- Modélisation des composants</li>
+                        <li>- Conception des structures et principes de fabrication et d'assemblage</li>
+                    </ul>
+
+                </div>
+
+                <div class="ROS">
+
+                    <h3>Orange Digital Center - 2026</h3>
+                    <h4>ROS2 - Robot Operating System 2</h4>
+
+                    <ul>
+                        <li>- Principes fondamentaux de ROS2</li>
+                        <li>- Communication entre les composants d'un robot ainsi que mise en œuvre des fonctionnalités robotiques de base</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- PROJETS ET RÉALISATIONS -->
+        <section>
+
+            <h2>PROJETS ET RÉALISATIONS</h2>
+
+            <div>
+
+                <h3>COFFRE-FORT ÉLECTRONIQUE</h3>
+
+                <ul>
+                    <li>- Contrôle d'accès sécurisé par code PIN depuis une interface web.</li>
+                    <li>- Commande du verrouillage et du déverrouillage à l'aide d'un servomoteur.</li>
+                    <li>- Détection des tentatives d'ouverture forcée grâce à des capteurs.</li>
+                    <li>- Déclenchement d'une alarme sonore en cas d'intrusion.</li>
+                    <li>- Transmission de notifications au propriétaire et possibilité de contrôler l'alarme à distance.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- OUTILS ET LOGICIELS -->
+        <section class="F">
+
+            <h2>OUTILS ET LOGICIELS</h2>
+
+            <div class="OUTILS">
+
+                <div class="dev">
+
+                    <h3>Développement et programmation</h3>
+
+                    <ul>
+                        <li>
+                            <img src="image.png" alt="" class="photo">
+                            VS Code
+                        </li>
+
+                        <li>
+                            <img src="image copy 2.png" alt="" class="photo">
+                            XAMPP
+                        </li>
+
+                        <li>
+                            <img src="image copy.png" alt="" class="photo">
+                            GitHub
+                        </li>
+
+                        <li>
+                            <img src="image copy 3.png" alt="" class="photo">
+                            Arduino IDE
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="desing">
+
+                    <h3>Design et création graphique</h3>
+
+                    <ul>
+                        <li>
+                            <img src="image copy 4.png" alt="" class="photo">
+                            Photoshop
+                        </li>
+
+                        <li>
+                            <img src="image copy 5.png" alt="" class="photo">
+                            Illustrator
+                        </li>
+
+                        <li>
+                            <img src="image copy 6.png" alt="" class="photo">
+                            Canva
+                        </li>
+
+                        <li>
+                            <img src="image copy 7.png" alt="" class="photo">
+                            CapCut
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="programmation">
+
+                    <h3>Langages de programmation</h3>
+
+                    <ul>
+                        <li>
+                            <img src="image copy 8.png" alt="" class="photo">
+                            Langage C
+                        </li>
+
+                        <li>
+                            <img src="image copy 9.png" alt="" class="photo">
+                            HTML5
+                        </li>
+
+                        <li>
+                            <img src="image copy 10.png" alt="" class="photo">
+                            CSS3
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="Bureau">
+
+                    <h3>Bureautique</h3>
+
+                    <ul>
+                        <li>
+                            <img src="image copy 11.png" alt="" class="photo">
+                            Word
+                        </li>
+
+                        <li>
+                            <img src="image copy 12.png" alt="" class="photo">
+                            Excel
+                        </li>
+
+                        <li>
+                            <img src="image copy 13.png" alt="" class="photo">
+                            PowerPoint
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h3>Conception et modélisation 3D</h3>
+
+                    <ul>
+                        <li>
+                            <img src="image copy 14.png" alt="" class="photo">
+                            SolidWorks
+                        </li>
+
+                        <li>
+                            <img src="image copy 15.png" alt="" class="photo">
+                            LightBurn
+                        </li>
+
+                        <li>
+                            <img src="image copy 16.png" alt="" class="photo">
+                            Tinkercad
+                        </li>
+
+                        <li>
+                            <img src="image copy 17.png" alt="" class="photo">
+                            Wokwi
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LANGUES -->
+        <section>
+
+            <h2>LANGUES</h2>
+
+            <ul>
+                <li>- Malgache : langue maternelle</li>
+                <li>- Français : niveau intermédiaire</li>
+                <li>- Anglais : niveau intermédiaire</li>
+            </ul>
+
+        </section>
+
+        <!-- CENTRES D'INTÉRÊT -->
+        <section>
+
+            <h2>CENTRES D'INTÉRÊT</h2>
+
+            <ul>
+                <li>- Technologie</li>
+                <li>- Innovation</li>
+                <li>- Robotique</li>
+                <li>- Lecture</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- FENÊTRE PHOTO -->
+    <div id="fenetrePhoto" onclick="fermerPhoto()">
+
+        <span>&times;</span>
+        <img id="photoAgrandie" src="" alt="Photo agrandie">
+
+    </div>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+
+        <p>© 2026 Mickaël ANDRIANJAFY - Tous droits réservés</p>
+
+    </footer>
+
+</body>
+</html>
